@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Amor en la Arena</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <!-- Pantalla de inicio -->
+      <section id="startScreen" class="card start-screen">
+        <h1>💖 Amor en la Arena 💐</h1>
+        <p class="subtitle">
+          Sube tus fotos y conquista con abrazos mágicos, corazones y buena vibra.
+        </p>
+
+        <div class="upload-grid">
+          <label class="upload-box">
+            <span>Avatar principal</span>
+            <input id="playerInput" type="file" accept="image/*" />
+            <small>1 foto (opcional)</small>
+            <img id="playerPreview" alt="Vista previa personaje principal" />
+          </label>
+
+          <label class="upload-box">
+            <span>Oponentes adorables</span>
+            <input id="enemyInput" type="file" accept="image/*" multiple />
+            <small>Varias fotos (opcional)</small>
+            <div id="enemyPreviewList" class="preview-list"></div>
+          </label>
+        </div>
+
+        <button id="playBtn" class="primary-btn">Jugar</button>
+      </section>
+
+      <!-- HUD del juego -->
+      <section id="gameScreen" class="hidden">
+        <header class="hud card">
+          <div>
+            <strong>Vida:</strong>
+            <span id="livesDisplay" aria-label="vidas"></span>
+          </div>
+          <div>
+            <strong>Puntos:</strong>
+            <span id="scoreDisplay">0</span>
+          </div>
+          <div>
+            <button id="restartBtn" class="secondary-btn">Reiniciar</button>
+          </div>
+        </header>
+
+        <!-- Área principal de juego -->
+        <div id="arena" class="arena" aria-label="Escenario del juego">
+          <div id="message" class="message hidden"></div>
+          <div id="player" class="character player"></div>
+        </div>
+
+        <p class="help-text">
+          Controles: ⬅️⬆️⬇️➡️ para moverte, <kbd>Espacio</kbd> para lanzar amor.
+        </p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
